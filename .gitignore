@@ -1,0 +1,9 @@
+# Ignore Firebase config so real keys don't get pushed
+firebase-config.js
+
+# Node modules (if you install packages later with npm)
+node_modules/
+
+# System/Editor files
+.DS_Store
+*.log

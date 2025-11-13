@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue Reporter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>TechHelp</h1>
+    <!-- <h2>Report an Issue</h2> -->
+    <form id="issueForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="laptopId">Laptop ID</label>
+      <input type="text" id="laptopId" required>
+
+      <label for="issueType">Issue Type</label>
+      <select id="issueType" required>
+        <option value="">-- Select --</option>
+        <option value="Hardware">Hardware</option>
+        <option value="Software">Software</option>
+        <option value="Network">Network</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="description">Description</label>
+      <textarea id="description" rows="4" required></textarea>
+
+      <button type="submit">Submit Issue</button>
+    </form>
+    <div id="popup" class="popup">Issue reported successfully 🎉</div>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

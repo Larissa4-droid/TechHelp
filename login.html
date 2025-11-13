@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Login</title>
+  <style>
+    body { font-family: Arial; display:flex; justify-content:center; align-items:center; height:100vh; background:#f4f6f9; }
+    .login-container { background:white; padding:30px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); width:100%; max-width:400px; }
+    input { width:100%; padding:12px; margin:8px 0; border-radius:6px; border:1px solid #ccc; }
+    button { width:100%; padding:12px; background:#007bff; color:white; border:none; border-radius:6px; cursor:pointer; margin-top:10px; }
+    button:hover { background:#0056b3; }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>IT Dashboard Login</h2>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button id="loginBtn">Login</button>
+    <p id="error" style="color:red;"></p>
+  </div>
+
+  <script type="module" src="login.js"></script>
+</body>
+</html>
